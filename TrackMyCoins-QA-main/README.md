@@ -1,1 +1,0 @@
-# TrackMyCoins-QA
